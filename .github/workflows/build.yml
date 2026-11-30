@@ -23,9 +23,9 @@ jobs:
           aosp-gcc: true
           aosp-clang: true
           ksu: true
-          ksu-next: true
+          ksu-url: https://github.com/KernelSU-Next/KernelSU-Next
           ksu-version: next
-          android-version: 14
+          android-version: 12
           aosp-clang-version: r383902
           disable-lto: true
           anykernel3: true
